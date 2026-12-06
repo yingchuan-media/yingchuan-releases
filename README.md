@@ -50,6 +50,37 @@
 
 <!-- release-stable:end -->
 
+<!-- release-android5-stable:start -->
+
+### Android 5.1 兼容版 0.1.5
+
+[版本与更新说明](https://github.com/yingchuan-media/yingchuan-releases/releases/tag/android5-v0.1.5) · 提交 `4e8cc291f2bed82afbc14650614b77cbe7d93f04` · 云端运行 #47613653802，尝试 1
+
+| 文件 | 下载 |
+| --- | --- |
+| BUILD_METADATA.json | [下载](https://github.com/yingchuan-media/yingchuan-releases/releases/download/android5-v0.1.5/BUILD_METADATA.json) |
+| SHA256SUMS.txt | [下载](https://github.com/yingchuan-media/yingchuan-releases/releases/download/android5-v0.1.5/SHA256SUMS.txt) |
+| yingchuan-0.1.5-arm64-v8a.apk | [下载](https://github.com/yingchuan-media/yingchuan-releases/releases/download/android5-v0.1.5/yingchuan-0.1.5-arm64-v8a.apk) |
+| yingchuan-0.1.5-armeabi-v7a.apk | [下载](https://github.com/yingchuan-media/yingchuan-releases/releases/download/android5-v0.1.5/yingchuan-0.1.5-armeabi-v7a.apk) |
+| yingchuan-0.1.5-x86_64.apk | [下载](https://github.com/yingchuan-media/yingchuan-releases/releases/download/android5-v0.1.5/yingchuan-0.1.5-x86_64.apk) |
+
+#### 功能改动
+
+- 新增电影、剧集、短剧、动漫、综艺五大发现站源（接入豆瓣推荐／热榜、Bangumi 每日放送与短剧聚合目录），支持多级筛选、分页加载及聚合跨站线路匹配起播。
+- 新增豆瓣数据源、豆瓣图片代理、Bangumi 接口与图片代理配置入口，并接入夸克／UC／百度／阿里云盘与 WebDAV／AList／Emby／Jellyfin 个人媒体库浏览和播放。
+- 采用 Apple 设计规范与液态玻璃视觉层次重构客户端主题、圆角、悬浮导航、菜单与排版体系，保留深色、浅色与跟随系统切换。
+- 新增进度条缩略图预览、播放代理路由、播放线路批量测速、片头广告检测、便携用户数据、封面模糊、老板键、Windows 小窗吸附、色彩调节及合并联合搜索。
+
+#### Bug 修复
+
+- 修复五大发现站源默认未高亮首分类及点击一级分类误报「当前分类不可用」的问题，修复电影「全部」默认仅返回极少片源及单页不足 25 条时提前断页的问题。
+- 修复豆瓣跨站聚合匹配因 `cacheTime` 配置指纹不一致导致已导入站源被全部误拒的问题，并提升百站级并发搜源调度、直链优先过滤与并发轻量探活速度。
+- 修复点播起播阶段画面闪烁、加载文案长期停留在「正在匹配播放源」及多线路失效时连续自动切线闪屏的问题。
+- 修复 HLS 关键帧偏移或切集打断旧跳转后，视频已正常播放但仍残留「正在跳转进度」提示的问题。
+- 精简移除同看、本地语音识别与双语字幕、实验存储导出等不稳定模块，统一账号权限与配置边界。
+
+<!-- release-android5-stable:end -->
+
 <!-- release-preview:start -->
 
 ### 预览版
